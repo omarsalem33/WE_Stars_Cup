@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "title": "اختبار تدريبي - الصف الثالث",
+    "subtitle": "الدراسات الفنية التخصصية (النظرية)",
+    "generalCount": 12,
+    "specCount": 12,
+    "total": 24
+  },
+  "general": [
+    {
+      "n": 1,
+      "subject": "اقتصاد",
+      "text": "تصنف العلاقة بين كمية العرض والاسعار بأنها .....",
+      "options": ["طردية", "عكسية", "إيجابية", "توازنية"],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "subject": "اقتصاد",
+      "text": "يعرف مبدأ ..... بالقدرة على التكيف مع جميع المتغيرات دون حدوث تعديل جوهري",
+      "options": ["وحدة الهدف", "الوظيفة", "المرونة", "تقسيم العمل"],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "subject": "دراسات",
+      "text": "من أمثلة حقول النفط بالساحل الغربي لخليج السويس ....",
+      "options": ["بلاعيم بحري", "شقير", "مرجان", "فيران"],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "subject": "دراسات",
+      "text": "تعد منطقة ...... النواة الأصغر حيث لا تضم سوى ربع الاحتياطي المؤكد استغلاله مستقبلا من الفوسفات.",
+      "options": ["القصير", "ابوطرطور", "ام الحويطات", "سفاجة"],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "subject": "عربي",
+      "text": "فيك الملائك أجناد مسومة الصورة فى الجملة -:",
+      "options": ["استعارة مكنية", "تشبيه بليغ", "استعارة تصريحية", "تشبيه مجمل"],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "subject": "عربي",
+      "text": "اطمأنت نفس المريض بعد الدواء إعراب كلمة (نفس) -:",
+      "options": ["توكيد معنوى مرفوع", "مفعول به", "فاعل مرفوع", "بدل مرفوع"],
+      "answer": 2
+    }
+    ,
+    {
+      "n": 7,
+      "subject": "English",
+      "text": "She never travels abroad, ........ ?",
+      "options": ["Doesn't she", "Did she", "Does she", "Didn't she"],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "subject": "English",
+      "text": "The company has a strong........for quality service.",
+      "options": ["Compliment", "Rhythm", "Generosity", "Reputation"],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "subject": "Physics",
+      "text": "A rectangular loop with dimensions 0.50 m × 0.60 m is placed in a uniform magnetic field of flux density 0.02 T. The field makes an angle of 45° with the normal to the loop. What is the magnetic flux through the loop?",
+      "options": ["2.40 × 10⁻³ Wb", "4.24 × 10⁻³ Wb", "6.00 × 10⁻³ Wb", "8.48 × 10⁻³ Wb"],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "subject": "Physics",
+      "text": "A circular coil of 49 turns has a diameter of 22 cm. The magnetic flux density at its centre is 7 × 10⁻⁵ T. What is the current flowing through the coil? (µ = 4π × 10⁻⁷ T·m/A)",
+      "options": ["0.25 A", "0.50 A", "0.125 A", "2.5 A"],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "subject": "Maths",
+      "text": "If y = sin(3x), then y'' is:",
+      "options": ["3cos(3x)", "-3sin(3x)", "-9sin(3x)", "9cos(3x)"],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "subject": "Maths",
+      "text": "If ³ⁿ⁻⁵P₂ = 90, then n = ........",
+      "options": ["3", "4", "5", "6"],
+      "answer": 2
+    }
+  ],
+  "specializations": {
+    "programming": {
+      "name": "برمجة",
+      "paper": "نموذج ١ - تطوير مواقع",
+      "questions": [
+        {
+          "n": 13,
+          "subject": "برمجة",
+          "text": "Which function protects against XSS attacks by converting special characters to HTML entities?",
+          "options": ["htmlentities()", "htmlspecialchars()", "strip_tags()", "sanitize()"],
+          "answer": 1
+        },
+        {
+          "n": 14,
+          "subject": "برمجة",
+          "text": "Which function connects a PHP script to a MySQL database?",
+          "options": ["mysql_old()", "mysqldb()", "mysqli_connect()", "mysqlphp()"],
+          "answer": 2
+        },
+        {
+          "n": 15,
+          "subject": "برمجة",
+          "text": "Which loop guarantees at least one execution before checking the condition?",
+          "options": ["for", "while", "do...while", "foreach"],
+          "answer": 2
+        },
+        {
+          "n": 16,
+          "subject": "برمجة",
+          "text": "What is the main security benefit of using prepared statements?",
+          "options": ["They make queries run faster", "They prevent SQL injection attacks", "They compress data", "They encrypt database connections"],
+          "answer": 1
+        },
+        {
+          "n": 17,
+          "subject": "برمجة",
+          "text": "Which HTML form attribute is essential for enabling file uploads?",
+          "options": ["method=\"GET\"", "action=\"upload.php\"", "enctype=\"multipart/form-data\"", "type=\"file\""],
+          "answer": 2
+        },
+        {
+          "n": 18,
+          "subject": "برمجة",
+          "text": "Where is session data stored by default?",
+          "options": ["On the client's browser", "In a database", "In a cookie", "On the server"],
+          "answer": 3
+        },
+        {
+          "n": 19,
+          "subject": "برمجة",
+          "text": "What does MVC stand for in Laravel?",
+          "options": ["Model, Variable, Controller", "Model, View, Component", "Model, View, Controller", "Module, View, Controller"],
+          "answer": 2
+        },
+        {
+          "n": 20,
+          "subject": "برمجة",
+          "text": "What does Eloquent ORM allow developers to do?",
+          "options": ["Interact with databases using PHP objects", "Work only with NoSQL databases", "Write raw SQL only", "Create tables without migrations"],
+          "answer": 0
+        },
+        {
+          "n": 21,
+          "subject": "برمجة",
+          "text": "What does middleware do in Laravel?",
+          "options": ["Stores database records", "Formats JSON responses", "Filters or modifies requests before they reach routes or controllers", "Creates Blade templates"],
+          "answer": 2
+        },
+        {
+          "n": 22,
+          "subject": "برمجة",
+          "text": "What does the Virtual DOM do?",
+          "options": ["Replaces the real DOM entirely", "Updates only the changed parts of the real DOM", "Slows down rendering performance", "Converts JSX to HTML"],
+          "answer": 1
+        },
+        {
+          "n": 23,
+          "subject": "برمجة",
+          "text": "What is JSX?",
+          "options": ["A JavaScript testing framework", "A syntax extension for JavaScript that allows HTML-like code", "A database query language", "A state management library"],
+          "answer": 1
+        },
+        {
+          "n": 24,
+          "subject": "برمجة",
+          "text": "What is state in React?",
+          "options": ["A function that returns JSX", "An object that holds dynamic data for a component", "A way to style components", "A lifecycle method"],
+          "answer": 1
+        }
+      ]
+    },
+    "communications": {
+      "name": "اتصالات",
+      "paper": "نموذج ٢ - اتصالات",
+      "questions": [
+        {
+          "n": 13,
+          "subject": "اتصالات",
+          "text": "The main advantage of fiber optic cable over coaxial cable is ……",
+          "options": ["Easy handling", "Lower initial cost", "Easy splicing", "Low loss"],
+          "answer": 3
+        },
+        {
+          "n": 14,
+          "subject": "اتصالات",
+          "text": "PON is the optical access technology developed to support a …… topology.",
+          "options": ["Point-to-point", "Ring", "Point-to-multipoint", "Mesh"],
+          "answer": 2
+        },
+        {
+          "n": 15,
+          "subject": "اتصالات",
+          "text": "…… is located at the customer's premises and has interfaces to devices such as PC, TV set and telephone set.",
+          "options": ["OLT", "ONU", "ODN", "ONT"],
+          "answer": 3
+        },
+        {
+          "n": 16,
+          "subject": "اتصالات",
+          "text": "The function of an antenna is converting ………",
+          "options": ["EM waves to electric signals", "Electric signals to EM waves", "A & B", "None of the above"],
+          "answer": 2
+        },
+        {
+          "n": 17,
+          "subject": "اتصالات",
+          "text": "When the VSWR approaches infinity, ………",
+          "options": ["All the power is transmitted", "Half the power is reflected", "All the power is reflected", "No power is reflected"],
+          "answer": 2
+        },
+        {
+          "n": 18,
+          "subject": "اتصالات",
+          "text": "The frequency range of the C band is ………",
+          "options": ["1 to 2 GHz", "8 to 12 GHz", "4 to 8 GHz", "27 to 40 GHz"],
+          "answer": 2
+        },
+        {
+          "n": 19,
+          "subject": "اتصالات",
+          "text": "The fundamental wave mode of a coaxial line is ………",
+          "options": ["TE10", "TEM", "TE11", "Quasi-TEM"],
+          "answer": 1
+        },
+        {
+          "n": 20,
+          "subject": "اتصالات",
+          "text": "The universally decided shape of the cell is ………",
+          "options": ["Square", "Circle", "Triangle", "Hexagon"],
+          "answer": 3
+        },
+        {
+          "n": 21,
+          "subject": "اتصالات",
+          "text": "Transferring a call from one base transceiver to another is called ………",
+          "options": ["Roaming", "Handoff", "Paging", "Location update"],
+          "answer": 1
+        },
+        {
+          "n": 22,
+          "subject": "اتصالات",
+          "text": "A cluster in a cellular system is a group of ………",
+          "options": ["Frequencies", "Cells", "Subscribers", "Mobile systems"],
+          "answer": 1
+        },
+        {
+          "n": 23,
+          "subject": "اتصالات",
+          "text": "EPC stands for:",
+          "options": ["Extended Packet Core", "Evolved Packet Core", "Enhanced Packet Circuit", "Evolved Protocol Core"],
+          "answer": 1
+        },
+        {
+          "n": 24,
+          "subject": "اتصالات",
+          "text": "Which database combines HLR and AUC functions in LTE?",
+          "options": ["EIR", "VLR", "PCRF", "HSS"],
+          "answer": 3
+        }
+      ]
+    },
+    "networks": {
+      "name": "شبكات",
+      "paper": "نموذج ٣ - شبكات",
+      "questions": [
+        {
+          "n": 13,
+          "subject": "شبكات",
+          "text": "Which of the following describes an Intrusion Prevention System (IPS)?",
+          "options": ["It only alerts the administrator about threats.", "It looks for signs of attacks and blocks them in real-time.", "It encrypts all network traffic.", "It connects different networks together."],
+          "answer": 1
+        },
+        {
+          "n": 14,
+          "subject": "شبكات",
+          "text": "Which principle of the CIA triad focuses on ensuring that data is accessible to authorized users when needed?",
+          "options": ["Confidentiality", "Integrity", "Availability", "Authentication"],
+          "answer": 2
+        },
+        {
+          "n": 15,
+          "subject": "شبكات",
+          "text": "Which command is used to recover from an err-disabled state caused by port security violations?",
+          "options": ["recover port-security", "errdisable recovery interval seconds", "no shutdown", "errdisable recovery cause psecure-violation"],
+          "answer": 3
+        },
+        {
+          "n": 16,
+          "subject": "شبكات",
+          "text": "What is the first step an attacker usually takes when planning a cyberattack?",
+          "options": ["Installing malware", "Gathering information about the target", "Deleting files", "Hacking passwords"],
+          "answer": 1
+        },
+        {
+          "n": 17,
+          "subject": "شبكات",
+          "text": "What does OSINT stand for?",
+          "options": ["Online Security Intelligence Network", "Open-Source Intelligence", "Operational Security Information", "Open-Standard Internet Network"],
+          "answer": 1
+        },
+        {
+          "n": 18,
+          "subject": "شبكات",
+          "text": "Which layer does IPsec operate at to encrypt and authenticate data packets?",
+          "options": ["Application layer", "Transport layer", "Network layer (IP layer)", "Data link layer"],
+          "answer": 2
+        },
+        {
+          "n": 19,
+          "subject": "شبكات",
+          "text": "What does \"InfoSec\" refer to?",
+          "options": ["Information Sector", "Information Security", "Internet Security", "Infrastructure Section"],
+          "answer": 1
+        },
+        {
+          "n": 20,
+          "subject": "شبكات",
+          "text": "Which of the following best describes Application Security?",
+          "options": ["Ensuring devices are protected from threats", "Securing data during network transmission", "Making sure software is safe and can't be easily attacked", "Planning for security incidents"],
+          "answer": 2
+        },
+        {
+          "n": 21,
+          "subject": "شبكات",
+          "text": "Which of the following is the primary purpose of physical barriers like fences and gates in network security?",
+          "options": ["To monitor network traffic", "To prevent unauthorized access to network devices", "To control temperature in server rooms", "To increase network speed"],
+          "answer": 1
+        },
+        {
+          "n": 22,
+          "subject": "شبكات",
+          "text": "Which of the following steps is necessary for configuring IKE Phase 2 in IPsec VPN?",
+          "options": ["Configuring the transform-set", "Configuring the ISAKMP policy", "Applying the crypto map to the router interface", "Defining the interesting traffic"],
+          "answer": 0
+        },
+        {
+          "n": 23,
+          "subject": "شبكات",
+          "text": "Which of the following is responsible for controlling network access in an IEEE 802.1X system?",
+          "options": ["Client (Supplicant)", "Authenticator", "Authentication Server", "Router"],
+          "answer": 1
+        },
+        {
+          "n": 24,
+          "subject": "شبكات",
+          "text": "Which of the following is a common tool used for OSINT?",
+          "options": ["Wireshark", "Shodan", "Telnet", "GRE"],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}
