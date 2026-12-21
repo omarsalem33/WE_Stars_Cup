@@ -229,6 +229,33 @@
     renderQuestion();
   }
 
+  /* ---------- إرسال النتيجة للشيت (في الخلفية) ---------- */
+  function sendResult(score, pct) {
+    var cfg = window.EXAM_CONFIG || {};
+    var url = cfg.resultsEndpoint;
+    if (!url) return;                 // مفيش لينك = مفيش إرسال
+    var payload = {
+      name: state.name,
+      specialization: data.specializations[state.spec].name,
+      score: score,
+      total: TOTAL,
+      percentage: pct,
+      timestamp: new Date().toISOString()
+    };
+    try {
+      // text/plain + no-cors: مفيش preflight، والصفحة مش بتستنى الرد
+      fetch(url, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload),
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) {
+      // أي خطأ في الإرسال ميتأثرش على عرض النتيجة
+    }
+  }
+
   /* ---------- التسليم ---------- */
   function askSubmit() {
     var blanks = state.answers.filter(function (a) { return a === null; }).length;
@@ -263,6 +290,7 @@
 
     var pct = Math.round(score / TOTAL * 100);
 
+    sendResult(score, pct);
     el["result-name"].textContent = state.name + " - " + data.specializations[state.spec].name;
     el["score-num"].textContent = String(score);
     el["score-pct"].textContent = pct + "%";
